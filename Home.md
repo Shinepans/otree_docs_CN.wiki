@@ -6,6 +6,7 @@
   - [1.1 教程文件](https://github.com/Shinepans/otree_docs_CN/wiki/1.1-%E6%95%99%E7%A8%8B%E6%96%87%E4%BB%B6)
 - [2.教程](#)
   - [2.1 创建一个简单的问卷](https://github.com/Shinepans/otree_docs_CN/wiki/2.1-%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E9%97%AE%E5%8D%B7)
+  - [2.2 创建一个行为学实验（PublicGoods）](https://github.com/Shinepans/otree_docs_CN/wiki/2.2-%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E8%A1%8C%E4%B8%BA%E5%AD%A6%E5%AE%9E%E9%AA%8C%EF%BC%88PublicGoods%EF%BC%89)
 - [3.概念概述](#)
 - [4.模型](#)
 - [5.视图](#)
