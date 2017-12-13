@@ -3,6 +3,7 @@
 ### 目录
 
 - [1.python教程](#)
+  - [1.1 教程文件](https://github.com/Shinepans/otree_docs_CN/wiki/1.1-%E6%95%99%E7%A8%8B%E6%96%87%E4%BB%B6)
 - [2.教程](#)
 - [3.概念概述](#)
 - [4.模型](#)
