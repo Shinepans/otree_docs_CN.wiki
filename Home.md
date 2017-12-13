@@ -5,6 +5,7 @@
 - [1.python教程](#)
   - [1.1 教程文件](https://github.com/Shinepans/otree_docs_CN/wiki/1.1-%E6%95%99%E7%A8%8B%E6%96%87%E4%BB%B6)
 - [2.教程](#)
+  - [2.1 创建一个简单的问卷](https://github.com/Shinepans/otree_docs_CN/wiki/2.1-%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E9%97%AE%E5%8D%B7)
 - [3.概念概述](#)
 - [4.模型](#)
 - [5.视图](#)
