@@ -7,6 +7,7 @@
 - [2.教程](#)
   - [2.1 创建一个简单的问卷](https://github.com/Shinepans/otree_docs_CN/wiki/2.1-%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E9%97%AE%E5%8D%B7)
   - [2.2 创建一个行为学实验（PublicGoods）](https://github.com/Shinepans/otree_docs_CN/wiki/2.2-%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E8%A1%8C%E4%B8%BA%E5%AD%A6%E5%AE%9E%E9%AA%8C%EF%BC%88PublicGoods%EF%BC%89)
+  - [2.3 创建行为实验 信任博弈（Trust Game）](https://github.com/Shinepans/otree_docs_CN/wiki/2.3-%E5%88%9B%E5%BB%BA%E8%A1%8C%E4%B8%BA%E5%AE%9E%E9%AA%8C---%E4%BF%A1%E4%BB%BB%E5%8D%9A%E5%BC%88%EF%BC%88Trust-Game%EF%BC%89)
 - [3.概念概述](#)
 - [4.模型](#)
 - [5.视图](#)
