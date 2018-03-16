@@ -2,6 +2,8 @@
 
 ### 目录
 
+- [0.安装otree](#)
+  - [0.1 在windows上安装otree](https://github.com/Shinepans/otree_docs_CN/wiki/0.1-%E5%9C%A8windows%E4%B8%8A%E5%AE%89%E8%A3%85otree)
 - [1.python教程](#)
   - [1.1 教程文件](https://github.com/Shinepans/otree_docs_CN/wiki/1.1-%E6%95%99%E7%A8%8B%E6%96%87%E4%BB%B6)
 - [2.教程](#)
