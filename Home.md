@@ -20,6 +20,7 @@
   - [3.4 对象层次结构](https://github.com/Shinepans/otree_docs_CN/wiki/3.4-%E5%AF%B9%E8%B1%A1%E5%B1%82%E6%AC%A1%E7%BB%93%E6%9E%84)
   - [3.5 参与者(Participants)](https://github.com/Shinepans/otree_docs_CN/wiki/3.5-%E5%8F%82%E4%B8%8E%E8%80%85(Participants))
   - [3.6 什么是"self"](https://github.com/Shinepans/otree_docs_CN/wiki/3.6-%E4%BB%80%E4%B9%88%E6%98%AF%22self%22%3F)
+  - [3.7 self 扩展](https://github.com/Shinepans/otree_docs_CN/wiki/3.7-%22self%22%E6%89%A9%E5%B1%95)
 - [4.模型](#)
 - [5.视图](#)
 - [6.模板](#)
